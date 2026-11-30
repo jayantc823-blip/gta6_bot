@@ -1,0 +1,5 @@
+yt-dlp[default]
+edge-tts
+python-telegram-bot
+google-genai
+aiohttp
